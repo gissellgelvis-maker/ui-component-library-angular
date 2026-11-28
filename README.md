@@ -81,7 +81,7 @@ Acciones de la tabla: ui-table emite eventos mediante actionTriggered. Explorer 
 
 Actualización local: al confirmar la eliminación, el servicio retira el registro del estado local mediante removeRow(). No se elimina información de la API externa.
 
-###Diagrama de flujo
+### Diagrama de flujo
 
 ```
                   Explorer
@@ -131,7 +131,7 @@ Actualización local: al confirmar la eliminación, el servicio retira el regist
                                    v
                             Tabla actualizada
 ```
-###Dos detalles que debes tener presentes:
+### Dos detalles que debes tener presentes:
 
 - El filtro status solamente aplica a Characters. Al cambiar de recurso, se reinicia.
 - Si la API devuelve un 404 por ausencia de resultados, el servicio lo trata como estado vacío y no como un error de conexión.
