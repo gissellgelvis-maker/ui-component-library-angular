@@ -205,8 +205,8 @@ Para comprobar que todo quedó bien instalado, esto es lo que debe aparecer en c
 | `npm install` | Termina sin errores. |
 | `ng build ui-lib` | `Library bundle generation complete` y `Output location: .../dist/ui-lib`. |
 | `ng serve demo-app` | `Application bundle generation complete` y `Local: http://localhost:4200/`. |
-| `ng test ui-lib --watch=false` | Todos los tests en verde (4 pasan al momento de escribir este documento). |
-| `ng test demo-app --watch=false` | Todos los tests en verde (6 pasan al momento de escribir este documento). |
+| `ng test ui-lib --watch=false` | 35 pruebas aprobadas en 4 archivos. |
+| `ng test demo-app --watch=false` | 6 pruebas aprobadas en 5 archivos. |
 
 ### En el navegador (`http://localhost:4200`)
 
@@ -475,13 +475,13 @@ ng test ui-lib --watch=false
 # Pruebas de la aplicación demo
 ng test demo-app --watch=false
 ```
-### Resultados de la última ejecución
+### Resultados de las pruebas
 
 | Proyecto | Archivos de prueba | Pruebas aprobadas |
 |---|---:|---:|
-| `ui-lib` | 4 | 4 |
+| `ui-lib` | 4 | 35 |
 | `demo-app` | 5 | 6 |
-| **Total** | **9** | **10** |
+| **Total** | **9** | **41** |
 
 Las pruebas de ui-lib verifican los componentes Button, Card, Select y Table.
 
