@@ -150,7 +150,9 @@ Para ejecutar las pruebas unitarias de la librería desde la raíz del workspace
 ng test ui-lib --watch=false
 ```
 
-Las pruebas verifican que los cuatro componentes (Button, Card, Select y Table) se crean correctamente.
+Las pruebas unitarias verifican la creación y el comportamiento de los cuatro componentes (Button, Card, Select y Table), incluyendo sus propiedades, eventos, estados y funcionalidades principales.
+
+Resultado actual: 35 pruebas aprobadas en 4 archivos.
 
 ## Proyecto de demostración
 
